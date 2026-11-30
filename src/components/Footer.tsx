@@ -41,6 +41,9 @@ export function Footer() {
             <a href="/privacy.html#terms" className="hover:text-fg">
               {t("footTerms")}
             </a>
+            <a href="/delete-account.html" className="hover:text-fg">
+              Delete account · खाता हटाएँ
+            </a>
           </div>
         </div>
 
