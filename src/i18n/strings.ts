@@ -6,7 +6,7 @@ function t<E extends string, H extends string>(en: E, hi: H) {
 
 export const strings = {
   brandName: t("Nagrik Seva Kendra", "नागरिक सेवा केंद्र"),
-  brandProduct: t("Sampada", "सम्पदा"),
+  brandProduct: t("Registry Saathi", "रजिस्ट्री साथी"),
 
   navFeatures: t("Features", "सुविधाएं"),
   navSecurity: t("Security & Trust", "सुरक्षा व भरोसा"),
@@ -20,11 +20,17 @@ export const strings = {
     "संपत्ति रिकॉर्ड — आखिरकार उतने ही भरोसेमंद, जितने होने चाहिए।",
   ),
   heroSub: t(
-    "Sampada brings official collector guideline rates and every major deed into one clear, bilingual portal — so citizens and professionals stop guessing and start knowing.",
-    "सम्पदा सरकारी कलेक्टर गाइडलाइन दरों और हर प्रमुख विलेख को एक स्पष्ट, द्विभाषी पोर्टल पर लाता है — ताकि नागरिक और पेशेवर अंदाज़ा लगाना बंद करें और सटीक जानकारी पाएं।",
+    "Nagrik Seva Kendra Registry Saathi brings official collector guideline rates and every major deed into one clear, bilingual portal — so citizens and professionals stop guessing and start knowing.",
+    "नागरिक सेवा केंद्र रजिस्ट्री साथी सरकारी कलेक्टर गाइडलाइन दरों और हर प्रमुख विलेख को एक स्पष्ट, द्विभाषी पोर्टल पर लाता है — ताकि नागरिक और पेशेवर अंदाज़ा लगाना बंद करें और सटीक जानकारी पाएं।",
   ),
   heroCtaPrimary: t("Try Now — it's free", "अभी आज़माएं — मुफ़्त"),
   heroCtaSecondary: t("See how it works", "यह कैसे काम करता है"),
+  appTitle: t("Get the app: NSK Registry Saathi", "ऐप लीजिए: NSK Registry Saathi"),
+  appSub: t(
+    "What a registry costs, in four questions. Free on Google Play.",
+    "रजिस्ट्री का पूरा खर्च, चार सवालों में। Google Play पर मुफ़्त।",
+  ),
+  footApp: t("App on Google Play", "Google Play पर ऐप"),
   heroNote: t("Free to get started. Takes less than a minute.", "शुरू करना मुफ़्त है। एक मिनट से भी कम समय लगता है।"),
 
   statsTitle: t("Built on real records, not estimates", "अनुमान नहीं, असली रिकॉर्ड पर आधारित"),
@@ -99,7 +105,7 @@ export const strings = {
   quoteAuthor: t("Nagrik Seva Kendra Team", "नागरिक सेवा केंद्र टीम"),
   quoteRole: t("Gwalior, Madhya Pradesh", "ग्वालियर, मध्य प्रदेश"),
 
-  ctaTitle: t("Ready to get started with Sampada?", "सम्पदा के साथ शुरुआत करने के लिए तैयार हैं?"),
+  ctaTitle: t("Ready to get started with Registry Saathi?", "रजिस्ट्री साथी के साथ शुरुआत करने के लिए तैयार हैं?"),
   ctaSub: t("Create your free account — it takes less than a minute.", "अपना मुफ़्त खाता बनाएं — एक मिनट से भी कम समय लगता है।"),
   ctaButton: t("Try Now", "अभी आज़माएं"),
 

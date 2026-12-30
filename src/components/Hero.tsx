@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { ArrowRight, MapPin, Sparkles } from "lucide-react";
+import { ArrowRight, MapPin, Smartphone, Sparkles } from "lucide-react";
 import { useLanguage, useT } from "../i18n/LanguageContext";
-import { ONBOARD_URL } from "../lib/constants";
+import { ONBOARD_URL, PLAY_URL } from "../lib/constants";
 import {
   DISTRICT_COUNT,
   GWALIOR_PLACES,
@@ -81,6 +81,18 @@ export function Hero() {
           </div>
 
           <p className="mt-4 text-xs text-muted">{t("heroNote")}</p>
+
+          <a
+            href={PLAY_URL}
+            className="mt-6 inline-flex max-w-full items-center gap-3 rounded-2xl border border-border bg-surface px-4 py-3 transition-colors hover:border-accent"
+          >
+            <Smartphone size={24} className="shrink-0 text-accent" />
+            <span>
+              <span className="block text-sm font-semibold text-fg">{t("appTitle")}</span>
+              <span className="block text-sm text-muted">{t("appSub")}</span>
+            </span>
+            <ArrowRight size={16} className="shrink-0 text-muted" />
+          </a>
         </div>
 
         <div className="relative">
