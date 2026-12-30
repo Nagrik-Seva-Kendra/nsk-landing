@@ -20,14 +20,14 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-surface/90 backdrop-blur">
       <div className="wrap flex h-16 items-center justify-between">
-        <a href="#top" className="flex items-baseline gap-2 shrink-0">
-          <span className="font-display text-lg font-bold text-fg">{t("brandName")}</span>
-          <span className="rounded-full bg-accent-soft px-2 py-0.5 text-xs font-semibold text-accent">
+        <a href="#top" className="flex shrink-0 items-baseline gap-1.5 whitespace-nowrap sm:gap-2">
+          <span className="font-display text-base font-bold text-fg sm:text-lg">{t("brandName")}</span>
+          <span className="rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-semibold text-accent sm:text-xs">
             {t("brandProduct")}
           </span>
         </a>
 
-        <nav className="hidden items-center gap-7 md:flex">
+        <nav className="hidden items-center gap-7 lg:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.key}
@@ -39,7 +39,7 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="hidden items-center gap-2 lg:flex">
           <button
             onClick={toggleLang}
             className="rounded-md border border-border px-2.5 py-1.5 text-xs font-semibold text-muted hover:text-fg"
@@ -63,7 +63,7 @@ export function Header() {
         </div>
 
         <button
-          className="p-2 text-fg md:hidden"
+          className="p-2 text-fg lg:hidden"
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
         >
@@ -72,7 +72,7 @@ export function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-border bg-surface px-6 pb-6 pt-2 md:hidden">
+        <div className="border-t border-border bg-surface px-6 pb-6 pt-2 lg:hidden">
           <nav className="flex flex-col gap-4 pt-4">
             {NAV_LINKS.map((link) => (
               <a

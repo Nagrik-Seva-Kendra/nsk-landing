@@ -1,4 +1,4 @@
-// Set VITE_APP_URL once the Sampada app is deployed (e.g. https://app.sampada.in).
+// Set VITE_APP_URL once the office app is deployed (e.g. https://app.nsk.mpe-registry.com).
 // Falls back to localhost for local development against the sibling `sampada` project.
 export const APP_URL = import.meta.env.VITE_APP_URL || "http://localhost:5173";
 
