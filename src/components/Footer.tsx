@@ -1,5 +1,6 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 import { useT } from "../i18n/LanguageContext";
+import { PLAY_URL } from "../lib/constants";
 
 export function Footer() {
   const t = useT();
@@ -26,6 +27,9 @@ export function Footer() {
             </a>
             <a href="#testimonials" className="hover:text-fg">
               {t("navTestimonials")}
+            </a>
+            <a href={PLAY_URL} className="hover:text-fg">
+              {t("footApp")}
             </a>
           </div>
         </div>

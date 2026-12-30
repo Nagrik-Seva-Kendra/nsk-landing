@@ -25,6 +25,12 @@ export const strings = {
   ),
   heroCtaPrimary: t("Try Now — it's free", "अभी आज़माएं — मुफ़्त"),
   heroCtaSecondary: t("See how it works", "यह कैसे काम करता है"),
+  appTitle: t("Get the app: NSK Registry Saathi", "ऐप लीजिए: NSK Registry Saathi"),
+  appSub: t(
+    "What a registry costs, in four questions. Free on Google Play.",
+    "रजिस्ट्री का पूरा खर्च, चार सवालों में। Google Play पर मुफ़्त।",
+  ),
+  footApp: t("App on Google Play", "Google Play पर ऐप"),
   heroNote: t("Free to get started. Takes less than a minute.", "शुरू करना मुफ़्त है। एक मिनट से भी कम समय लगता है।"),
 
   statsTitle: t("Built on real records, not estimates", "अनुमान नहीं, असली रिकॉर्ड पर आधारित"),

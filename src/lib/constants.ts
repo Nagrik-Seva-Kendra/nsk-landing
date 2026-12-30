@@ -7,3 +7,7 @@ export const APP_URL = import.meta.env.VITE_APP_URL || "http://localhost:5173";
 // have an account, the login page (linked from onboarding) handles that —
 // the landing page doesn't need to know the difference.
 export const ONBOARD_URL = `${APP_URL}/onboarding`;
+
+// NSK Registry Saathi, the app for phones; in the Play Store since 30-12-2026.
+export const PLAY_URL =
+  "https://play.google.com/store/apps/details?id=in.nagrikseva.gdlcalc";
